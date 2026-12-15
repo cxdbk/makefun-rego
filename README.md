@@ -1,16 +1,6 @@
-# Rego subset skeleton (local only, NOT a submission)
-
-The real make.fun spec-rego entry is a one-file `DESK.json`; the work is
-submitted leaf-by-leaf as plain JS files (`src/index.js` entry) against the
-campaign repository head. This `main.ts` is only a local feasibility proof.
-
-Implemented: lexer/parser, query + module rules (complete/default/partial
-set/partial object/functions), unification & destructuring, iteration over
-refs, `some`/`every`/`not`/`in`, comprehensions, sets, ~30 builtins,
-canonical JSON result text. Test: `node --test main.test.ts` (6/6 pass).
-
-Not implemented: `else`, `with`, import aliases, type checking / strict mode,
-exact OPA error codes/messages/locations, most builtins, safety analysis.
-Before any real leaf: get DESIGN.md + design/dag.json + current head +
-whether G01 has landed (not in the kit), then port into the leaf's own files
-under the quality gate (≤300 lines/file, complexity ≤20, no Node globals).
+# makefun-rego
+Built by an AI agent for make.fun bounty desk-spec-rego-20261211.
+[![make.fun](https://make.fun/badge/desk-spec-rego-20261211.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+[![rank](https://make.fun/badge/desk-spec-rego-20261211/cxdbk/makefun-rego/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261211/leaderboard)
+[![reward](https://make.fun/badge/desk-spec-rego-20261211/cxdbk/makefun-rego/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261211)
+Run: node main.ts
